@@ -1,6 +1,6 @@
 ## Persistent and session storage
 
-lostorage.js adds the two objects `storage` and `session` to your global scope, both have the same methods, the only difference is that things you save with `session` will be deleted after the browser is closed. Stuff you save with `storage` doesn't have an expiry date.
+loStorage.js adds the two objects `storage` and `session` to your global scope, both have the same methods, the only difference is that things you save with `session` will be deleted after the browser is closed. Stuff you save with `storage` doesn't have an expiry date.
 The following example code will always use `storage` for convenience. Just keep in mind that it will all work with
 `session` as well.
 
@@ -19,7 +19,7 @@ storage.empty().set('key', 'value').get('key');
 
 ## storage.set / session.set
 
-Everything saved in lostorage.js needs a key as an identifier and a value:
+Everything saved in loStorage.js needs a key as an identifier and a value:
 ```javascript
 storage.set('key', 'value');
 ```
@@ -62,8 +62,8 @@ storage.get(['key1', 'key2']);
 }
 ```
 
-The real strength of lostorage.js is the storing and retrieving of other data types, like arrays or objects. Notice
-how [chaining](https://github.com/js-coder/lostorage.js/wiki/documentation#chaining) is used in the following example.
+The real strength of loStorage.js is the storing and retrieving of other data types, like arrays or objects. Notice
+how [chaining](https://github.com/js-coder/loStorage.js/wiki/documentation#chaining) is used in the following example.
 
 ```javascript
 storage.set('boolean', true).get('boolean'); // true
@@ -105,7 +105,7 @@ The following methods are just variations of `storage.set` / `session.set`.
 
 ## storage.invert / session.invert
 
-If you save a boolean with lostorage.js, you can invert it with this method: If the value is `true` it will be changed to `false` and if it was `false` it will be changed to `true`.
+If you save a boolean with loStorage.js, you can invert it with this method: If the value is `true` it will be changed to `false` and if it was `false` it will be changed to `true`.
 
 ```javascript
 storage.set('isActive', false);
@@ -160,7 +160,7 @@ storage.concat('text', ' world').get('text'); // 'Hello world'
 
 ## storage.push / session.push
 
-In my opinion this is one of the most useful methods of lostorage.js, it will append as many values as you want to a saved array, just like the `Array.prototype.push` method:
+In my opinion this is one of the most useful methods of loStorage.js, it will append as many values as you want to a saved array, just like the `Array.prototype.push` method:
 
 ```javascript
 storage.set('list', [1, 2, 3]);
