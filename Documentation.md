@@ -176,7 +176,7 @@ This method is similiar to the `push` method, but for objects:
 
 ```javascript
 storage.set('object', { a: 1 });
-storage.extend('object', 'b', 1).get('object'); // { a: 1, b: 2 }
+storage.extend('object', 'b', 2).get('object'); // { a: 1, b: 2 }
 ```
 
 If you want to add several new fields, you can add an object as the second parameter:
