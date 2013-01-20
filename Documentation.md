@@ -133,11 +133,12 @@ storage.add('counter', 5).get('counter'); // 7
 
 ## storage.increase / session.increase
 
-This method will just call the `add method` with the second parameter as `1`:
+This method works just like `add` but has a default value of 1.
 
 ```javascript
 storage.set('counter', 0);
 storage.increase('counter').get('counter'); // 1
+storage.increase('counter', 2).get('counter'); // 3
 ```
 
 ## storage.decrease / session.decrease
