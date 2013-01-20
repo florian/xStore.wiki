@@ -20,7 +20,7 @@ var session = loStorage.session;
 Using [Component](https://github.com/component/component)?
 
 ```sh
-component install js-coder/loStorage.js
+$ component install js-coder/loStorage.js
 ```
 
 Using CoffeeScript?
