@@ -17,13 +17,13 @@ var storage = loStorage.storage;
 var session = loStorage.session;
 ```
 
-Use [Component]?
+Using [Component](https://github.com/component/component)?
 
 ```sh
 component install js-coder/loStorage.js
 ```
 
-Use CoffeeScript?
+Using CoffeeScript?
 
 ```coffee
 {storage, session} = require('loStorage.js');
